@@ -28,7 +28,7 @@ while True:
         break
 
     print("Too many characters. Try again.")
-    user_pincode = input("Enter your pincode for deliviery (max 6 chars): ")  # ✅ re-prompt moved inside loop
+    user_pincode = input("Enter your pincode for deliviery (max 6 chars): ")  
 
 if int(user_pincode) in navi_mumbai_pincodes:
     print("Valid pincode, Your order can be shipped.")
